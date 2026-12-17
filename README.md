@@ -1,3 +1,5 @@
+> 本仓库用于 GitHub Skills 入门练习，保留原课程内容与署名。主要项目见 [Akeeeh 的个人主页](https://github.com/Akeeeh)。
+
 <header>
 
 <!--
